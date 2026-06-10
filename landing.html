@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+        nav{
+            background-color:brown;
+            color: white;
+            padding: 15px
+        }
+        nav ul{
+            list-style-type: none;
+            display: flex;
+            justify-content:center;
+            gap: 20px;
+        }
+        nav ul li{
+                margin: 0 20px;
+        }
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+        }
+        a:hover{
+            color: black;
+        }
+
+        .hero{
+            height:400px;
+            background-image: url(https://cdn.pixabay.com/photo/2015/09/09/22/07/iron-man-933709_960_720.jpg);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            
+        }
+        .hero h1{
+            color: white;
+            font-size: 50px;
+        }
+        .content{
+            display:flex;
+            gap: 30px;
+            Padding: 40px;
+            border-radius:6px;
+        }
+        .column{
+            background-color:gray;
+            padding: 20px;
+        }
+        footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        .content h3{
+            color: white;
+            text-align:center;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Services</a></li>
+            <li><a href="">Gallery</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
+    </nav>
+    <section class="hero">
+        <h1>Welcome to my Website</h1>
+    </section>
+    <section class="content">
+        <div class="column">
+        <h3>Web Development</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente nisi explicabo modi repellat reprehenderit. Rem labore nisi nulla magnam obcaecati eum ipsa veniam nihil unde fuga error quibusdam facilis voluptate fugiat temporibus, a recusandae mollitia laboriosam sequi perspiciatis libero necessitatibus!</p>
+        </div>
+        <div class="column">
+        <h3>Mobile Development</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente nisi explicabo modi repellat reprehenderit. Rem labore nisi nulla magnam obcaecati eum ipsa veniam nihil unde fuga error quibusdam facilis voluptate fugiat temporibus, a recusandae mollitia laboriosam sequi perspiciatis libero necessitatibus!</p>
+        </div>
+        <div class="column">
+        <h3>Cloud and DevOps</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente nisi explicabo modi repellat reprehenderit. Rem labore nisi nulla magnam obcaecati eum ipsa veniam nihil unde fuga error quibusdam facilis voluptate fugiat temporibus, a recusandae mollitia laboriosam sequi perspiciatis libero necessitatibus!</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

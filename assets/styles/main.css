@@ -1,0 +1,100 @@
+body{
+    font-family:'times new roman', serif;
+    background-color:purple;
+}
+
+h1{
+    color:blue;
+    text-align:center;
+    text-decoration:underline;
+}
+
+h2{
+    color:red;
+}
+
+h3{
+    color:red;
+}
+
+p{
+    color:black;
+    font-size:20px;
+}
+
+a{
+   text-decoration:none;
+   color:white;
+   background-color:blue;
+   margin-right:10px;
+   padding:10px 15px 10px 15px;
+   border-radius:6px; 
+}
+
+a:hover{
+    background-color:black;
+}
+
+hr{
+    border:1px solid black;
+}
+
+.heading{
+    color:red;
+}
+
+.first{
+    font-size:25px;
+    color:white;
+}
+
+.second{
+    font-size:25px;
+    color:white;
+}
+
+.third{
+    font-size:25px;
+    color:white;
+}
+
+.fourth{
+    font-size:25px;
+    color:white;
+}
+.fifth{
+    font-size:25px;
+    color:white;
+}
+
+.sixth{
+    font-size:25px;
+    color:white;
+}
+
+.seventh{
+    font-size:25px;
+    color:white;
+}
+
+.eighth{
+    font-size:25px;
+    color:white;
+}
+
+.second_heading{
+    color:red;
+}
+
+.third-heading{
+    color:red;
+    font-size:30px
+}
+
+.body_first{
+    background-color:black;
+}
+
+.carousel-inner img{
+    height:90vh;
+}
